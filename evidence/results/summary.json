@@ -1,0 +1,96 @@
+{
+  "version": "5a5b461ff2837b192a9ed12d05d28f39b5f6f80ddda7e14469f9c96405b1c982",
+  "sha256": {
+    "main.py": "3d0513e2ff8daad7a8dd00973c68cabeec2f37cf013432ee7d9b072930e12669",
+    "classifier.py": "c52239959861d96613107cd446de98cf44181bb2ce62f75c579d3db292c7ca3f",
+    "context5.py": "c50b94552afc3caa25594b35f1cb34aee8350e3ec1cc54247294b0b76fa31c2c",
+    "message_intent.py": "eda43a7c15b56d8215e7d95232e239fe89b8cd592c95428b5b142e9760d189c9",
+    "intent_examples.json": "c455413458b43483c58754e6165e24a7891a86fa16db461d1157e37ab94dd6b0",
+    "complaint_context.py": "eeb03be5802c4cc4a0835962dff2ef383f154e1764e7ed85c9e1ae2adf434b67",
+    "complaint_examples.py": "002c0f5f6d6c388f39ac6db1dd712fdd528214e4d2ef5edc7049c84bf3725bd0",
+    "context_examples.py": "aedbc6bf33ca5ed3b8cede7f2069ab773fd97ed706c1b6eb26247ddfd3c12fd1",
+    "dataset.py": "5bb5c56bf74ccac7c3c1fc3cdde25a959a2cbae34b3dd9d36e4b294d01e10d06",
+    "complaint_pairs.txt": "ae16ad4fbedde532a5a11fa0f8261cb8bf08b307b40cfcf3244aa2883f6be4b4",
+    "question_intent.py": "0f863ed945c62b7870125680050bcb3480fdaaac85c3544f5a9efb707d4ed63a",
+    "reference_intents.py": "9ff83b35ec2106417fd2f5f41dd7eb8122fd3f0a17a3e050e76458582d7cb924",
+    "intent5.onnx": "4c84a61f6cc303b486775341239a9e9369c88f6a9fdf7a386fe0852e1f56d91c",
+    "intent_tokenizer.json": "45cc9f974145661db6bc020795839d1dc371adc19a9c78b910393209b4fe5efc"
+  },
+  "raw_templates": 10000,
+  "unique_templates": 9900,
+  "template_groups": {
+    "reference": [
+      5,
+      5
+    ],
+    "outside_reference": [
+      9487,
+      9895
+    ]
+  },
+  "fresh": [
+    96,
+    100
+  ],
+  "fresh_confusion": [
+    [
+      16,
+      0,
+      0,
+      0,
+      4
+    ],
+    [
+      0,
+      20,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      20,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      20,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      20
+    ]
+  ],
+  "ablation": {
+    "historical": 38,
+    "without_rubert": 41,
+    "with_rubert": 50,
+    "historical_corrections": {
+      "RuBERT": 9,
+      "Правила": 3
+    }
+  },
+  "message_lengths": [
+    [
+      "Кириллица",
+      4096,
+      4096,
+      17
+    ],
+    [
+      "Эмодзи",
+      2048,
+      4096,
+      17
+    ]
+  ],
+  "cleaner_delay_regression": "Жалоба"
+}

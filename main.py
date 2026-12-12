@@ -12,6 +12,7 @@ from telegram.ext import (
 from classifier import classify_text
 
 
+MAX_TELEGRAM_TEXT_LENGTH = 4096
 
 
 
@@ -32,10 +33,12 @@ async def handle_message(
     text = update.message.text
     category = classify_text(text)
 
-    await update.message.reply_text(
-        f"Текст: {text}\n"
-        f"Категория: {category}"
-    )
+    category_reply = f"Категория: {category}"
+    reply = f"Текст: {text}\n{category_reply}"
+    if len(reply.encode("utf-16-le")) // 2 <= MAX_TELEGRAM_TEXT_LENGTH:
+        await update.message.reply_text(reply)
+    else:
+        await update.message.reply_text(category_reply, do_quote=True)
 
 
 
